@@ -1,0 +1,10 @@
+node_modules/
+dist/
+__pycache__/
+*.py[cod]
+qa-*.png
+*.log
+一目棋院.html
+.env
+.env.*
+.DS_Store

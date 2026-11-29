@@ -1,0 +1,270 @@
+{
+  "formatVersion": 1,
+  "coordinateConvention": "SGF aa = x0,y0. No geometric transformations. Each linear diagram main line is reproduced exactly; continuations require matching setup positions.",
+  "verificationLimits": "SGF agreement establishes documentary provenance, not universal joseki correctness. Legality checked separately by app core. No engine and no full-board evaluation.",
+  "lessons": [
+    {
+      "id": "joseki-star-attach-block",
+      "url": "https://senseis.xmp.net/?44PointLowApproachAttach",
+      "family": "4-4",
+      "status": "传统变化片段",
+      "fragments": [
+        {
+          "diagramSGFurl": "https://senseis.xmp.net/diagrams/45/978d534e75518a2f63109c7c6ff47e87.sgf",
+          "downloadedSGF": "(;GM[1]FF[4]SZ[19]\nGN[Tsuke-osae (attach-and-block)]\nPC[http://senseis.xmp.net/?44PointLowApproach]AP[GoWiki:2009]\nDT[2009-04-22]\nC[Diagram from http://senseis.xmp.net/?44PointLowApproach\n\nTsuke-osae (attach-and-block)]\nPL[W]\n\nAB[dd]\n\n;W[fc]C[W1]MN[1]\n;B[fd]C[B2]MN[2]\n;W[gd]C[W3]MN[3]\n;B[ec]C[B4]MN[4]\n;W[fe]C[W5]MN[5]\n;B[ed]C[B6]MN[6]\n;W[ge]C[W7]MN[7]\n;B[df]C[B8]MN[8]\n\n;\n)\n",
+          "branchPath": "main",
+          "moveStart": 0,
+          "moveEnd": 8,
+          "diagramIndex": 3
+        }
+      ],
+      "scope": "Exact downloaded diagram sequences; comments are newly authored teaching interpretation, not engine-verified evaluation."
+    },
+    {
+      "id": "joseki-star-attach-extend",
+      "url": "https://senseis.xmp.net/?44PointLowApproachAttach",
+      "family": "4-4",
+      "status": "传统变化片段",
+      "fragments": [
+        {
+          "diagramSGFurl": "https://senseis.xmp.net/diagrams/18/5bf867d37abcaf40e1ded6e303278f7f.sgf",
+          "downloadedSGF": "(;GM[1]FF[4]SZ[19]\nGN[Tsuke-nobi (attach-and-extend)]\nPC[http://senseis.xmp.net/?44PointLowApproach]AP[GoWiki:2009]\nDT[2009-04-22]\nC[Diagram from http://senseis.xmp.net/?44PointLowApproach\n\nTsuke-nobi (attach-and-extend)]\nPL[W]\n\nAB[dd]\nLB[cc:b][ed:a]\n\n;W[fc]C[W1]MN[1]\n;B[fd]C[B2]MN[2]\n;W[gd]C[W3]MN[3]\n;B[fe]C[B4]MN[4]\n;W[ec]C[W5]MN[5]\n;B[dc]C[B6]MN[6]\n;W[hc]C[W7]MN[7]\n\n;LB[cc:b][ed:a]\n)\n",
+          "branchPath": "main",
+          "moveStart": 0,
+          "moveEnd": 7,
+          "diagramIndex": 4
+        }
+      ],
+      "scope": "Exact downloaded diagram sequences; comments are newly authored teaching interpretation, not engine-verified evaluation."
+    },
+    {
+      "id": "joseki-star-attach-cut",
+      "url": "https://senseis.xmp.net/?44PointLowApproachAttach",
+      "family": "4-4",
+      "status": "传统变化片段",
+      "fragments": [
+        {
+          "diagramSGFurl": "https://senseis.xmp.net/diagrams/4/bec06b92cb58ec2d4e4c495405baae96.sgf",
+          "downloadedSGF": "(;GM[1]FF[4]SZ[19]\nGN[Attach-and-cut]\nPC[http://senseis.xmp.net/?44PointLowApproach]AP[GoWiki:2009]\nDT[2009-04-22]\nC[Diagram from http://senseis.xmp.net/?44PointLowApproach\n\nAttach-and-cut]\nPL[W]\n\nAB[dd]\n\n;W[fc]C[W1]MN[1]\n;B[fd]C[B2]MN[2]\n;W[gd]C[W3]MN[3]\n;B[gc]C[B4]MN[4]\n;W[eb]C[W5]MN[5]\n;B[dc]C[B6]MN[6]\n;W[fe]C[W7]MN[7]\n;B[fb]C[B8]MN[8]\n;W[ec]C[W9]MN[9]\n;B[ed]C[B10]MN[10]\n\n;\n)\n",
+          "branchPath": "main",
+          "moveStart": 0,
+          "moveEnd": 10,
+          "diagramIndex": 5
+        }
+      ],
+      "scope": "Exact downloaded diagram sequences; comments are newly authored teaching interpretation, not engine-verified evaluation."
+    },
+    {
+      "id": "joseki-star-wedge",
+      "url": "https://senseis.xmp.net/?44PointLowApproachAttach",
+      "family": "4-4",
+      "status": "传统变化片段",
+      "fragments": [
+        {
+          "diagramSGFurl": "https://senseis.xmp.net/diagrams/18/58ea728f181287fb44ad9d6f12362ff2.sgf",
+          "downloadedSGF": "(;GM[1]FF[4]SZ[19]\nGN[Wedge]\nPC[http://senseis.xmp.net/?44PointLowApproach]AP[GoWiki:2009]\nDT[2009-04-22]\nC[Diagram from http://senseis.xmp.net/?44PointLowApproach\n\nWedge]\nPL[W]\n\nAB[dd]\nLB[cd:a]\n\n;W[fc]C[W1]MN[1]\n;B[fd]C[B2]MN[2]\n;W[ed]C[W3]MN[3]\n;B[ee]C[B4]MN[4]\n;W[ec]C[W5]MN[5]\n;B[de]C[B6]MN[6]\n;W[dc]C[W7]MN[7]\n;B[cc]C[B8]MN[8]\n;W[cb]C[W9]MN[9]\n;B[bb]C[B10]MN[10]\n\n;LB[cd:a]\n)\n",
+          "branchPath": "main",
+          "moveStart": 0,
+          "moveEnd": 10,
+          "diagramIndex": 6
+        }
+      ],
+      "scope": "Exact downloaded diagram sequences; comments are newly authored teaching interpretation, not engine-verified evaluation."
+    },
+    {
+      "id": "joseki-star-low-pincer-corner",
+      "url": "https://senseis.xmp.net/?44PointOneSpaceLowPincerInvasionBlock",
+      "family": "4-4",
+      "status": "传统变化片段",
+      "fragments": [
+        {
+          "diagramSGFurl": "https://senseis.xmp.net/diagrams/7/a7dc633dab1136be00962f18eeae9642.sgf",
+          "downloadedSGF": "(;GM[1]FF[4]SZ[19]\nGN[Traditional joseki]\nPC[https://senseis.xmp.net/?44PointOneSpaceLowPincerInvasionBlock]AP[GoWiki:2009]\nDT[2023-11-28]\nC[Diagram from https://senseis.xmp.net/?44PointOneSpaceLowPincerInvasionBlock\n\nTraditional joseki]\nPL[W]\n\nAB[dd][dj]\nCR[dj]\nLB[eb:a]\n\n;W[fc]C[W1]MN[1]\n;B[hc]C[B2]MN[2]\n;W[cc]C[W3]MN[3]\n;B[cd]C[B4]MN[4]\n;W[dc]C[W5]MN[5]\n;B[ed]C[B6]MN[6]\n;W[fb]C[W7]MN[7]\n;B[ge]C[B8]MN[8]\n\n;CR[dj]\nLB[eb:a]\n)\n",
+          "branchPath": "main",
+          "moveStart": 0,
+          "moveEnd": 8,
+          "diagramIndex": 1
+        }
+      ],
+      "scope": "Exact downloaded diagram sequences; comments are newly authored teaching interpretation, not engine-verified evaluation."
+    },
+    {
+      "id": "joseki-star-large-knight-invasion",
+      "url": "https://senseis.xmp.net/?44PointLowApproachLargeLowExtension",
+      "family": "4-4",
+      "status": "传统变化片段",
+      "fragments": [
+        {
+          "diagramSGFurl": "https://senseis.xmp.net/diagrams/2/20cd60d6460076d21117468da9f61f3e.sgf",
+          "downloadedSGF": "(;GM[1]FF[4]SZ[19]\nGN[The 3-3 invasion: new line]\nPC[http://senseis.xmp.net/?44PointLowApproachLargeLowExtension]AP[GoWiki:2009]\nDT[2009-04-22]\nC[Diagram from http://senseis.xmp.net/?44PointLowApproachLargeLowExtension\n\nThe 3-3 invasion: new line]\nPL[W]\n\nAB[dd][cg]\nAW[fc]\nLB[cf:a]\n\n;W[cc]C[W1]MN[1]\n;B[dc]C[B2]MN[2]\n;W[cd]C[W3]MN[3]\n;B[de]C[B4]MN[4]\n;W[ce]C[W5]MN[5]\n;B[db]C[B6]MN[6]\n\n;LB[cf:a]\n)\n",
+          "branchPath": "main",
+          "moveStart": 0,
+          "moveEnd": 6,
+          "diagramIndex": 3
+        },
+        {
+          "diagramSGFurl": "https://senseis.xmp.net/diagrams/1/67d19d33d0ddc877bfa7cd38665882fd.sgf",
+          "downloadedSGF": "(;GM[1]FF[4]SZ[19]\nGN[The 3-3 invasion: new line (continued)]\nPC[http://senseis.xmp.net/?44PointLowApproachLargeLowExtension]AP[GoWiki:2009]\nDT[2009-04-22]\nC[Diagram from http://senseis.xmp.net/?44PointLowApproachLargeLowExtension\n\nThe 3-3 invasion: new line (continued)]\nPL[W]\n\nAB[db][dc][dd][de][cg]\nAW[cc][fc][cd][ce]\nCR[fc]\n\n;W[cf]C[W1]MN[1]\n;B[df]C[B2]MN[2]\n;W[bg]C[W3]MN[3]\n;B[ch]C[B4]MN[4]\n;W[bh]C[W5]MN[5]\n;B[ci]C[B6]MN[6]\n;W[bi]C[W7]MN[7]\n;B[jc]C[B8]MN[8]\n\n;CR[fc]\n)\n",
+          "branchPath": "main",
+          "moveStart": 0,
+          "moveEnd": 8,
+          "diagramIndex": 4
+        }
+      ],
+      "scope": "Exact downloaded diagram sequences; comments are newly authored teaching interpretation, not engine-verified evaluation."
+    },
+    {
+      "id": "joseki-komoku-knight-corner",
+      "url": "https://senseis.xmp.net/?34PointLowApproachKeima",
+      "family": "3-4",
+      "status": "传统变化片段",
+      "fragments": [
+        {
+          "diagramSGFurl": "https://senseis.xmp.net/diagrams/34/278e06f472cb21bd61efaf280e4e630c.sgf",
+          "downloadedSGF": "(;GM[1]FF[4]SZ[19]\nGN[corner]\nPC[http://senseis.xmp.net/?34PointLowApproachKnightsMoveExtension]AP[GoWiki:2009]\nDT[2009-05-06]\nC[Diagram from http://senseis.xmp.net/?34PointLowApproachKnightsMoveExtension\n\ncorner]\nPL[W]\n\nAB[cd]\n\n;W[ec]C[W1]MN[1]\n;B[df]C[B2]MN[2]\n;W[cc]C[W3]MN[3]\n;B[bc]C[B4]MN[4]\n;W[dd]C[W5]MN[5]\n;B[ce]C[B6]MN[6]\n;W[cb]C[W7]MN[7]\n;B[cj]C[B8]MN[8]\n\n;\n)\n",
+          "branchPath": "main",
+          "moveStart": 0,
+          "moveEnd": 8,
+          "diagramIndex": 2
+        }
+      ],
+      "scope": "Exact downloaded diagram sequences; comments are newly authored teaching interpretation, not engine-verified evaluation."
+    },
+    {
+      "id": "joseki-komoku-diagonal-pressure",
+      "url": "https://senseis.xmp.net/?34PointLowApproachDiagonal",
+      "family": "3-4",
+      "status": "资料分支片段；不作发明年代结论",
+      "fragments": [
+        {
+          "diagramSGFurl": "https://senseis.xmp.net/diagrams/41/e23e0427227a9f431d027d9cb0e70c03.sgf",
+          "downloadedSGF": "(;GM[1]FF[4]SZ[19]\nGN[Continuation]\nPC[https://senseis.xmp.net/?34PointLowApproachDiagonal]AP[GoWiki:2009]\nDT[2022-08-22]\nC[Diagram from https://senseis.xmp.net/?34PointLowApproachDiagonal\n\nContinuation]\nPL[B]\n\nAB[cd]\nAW[ec]\n\n;B[de]C[B1]MN[1]\n;W[ic]C[W2]MN[2]\n;B[gc]C[B3]MN[3]\n;W[ee]C[W4]MN[4]\n;B[ef]C[B5]MN[5]\n;W[fe]C[W6]MN[6]\n;B[dg]C[B7]MN[7]\n;W[hd]C[W8]MN[8]\n;B[dc]C[B9]MN[9]\n;W[eb]C[W10]MN[10]\n\n;\n)\n",
+          "branchPath": "main",
+          "moveStart": 0,
+          "moveEnd": 10,
+          "diagramIndex": 9
+        }
+      ],
+      "scope": "Exact downloaded diagram sequences; comments are newly authored teaching interpretation, not engine-verified evaluation."
+    },
+    {
+      "id": "joseki-komoku-low-pincer-push",
+      "url": "https://senseis.xmp.net/?34PointLowApproachOneSpaceLowPincer",
+      "family": "3-4",
+      "status": "资料分支片段；不作发明年代结论",
+      "fragments": [
+        {
+          "diagramSGFurl": "https://senseis.xmp.net/diagrams/36/dd8b1a38063a052882c05cf0966546e0.sgf",
+          "downloadedSGF": "(;GM[1]FF[4]SZ[19]\nGN[Push and Cut]\nPC[https://senseis.xmp.net/?34PointLowApproachOneSpaceLowPincer]AP[GoWiki:2009]\nDT[2022-09-07]\nC[Diagram from https://senseis.xmp.net/?34PointLowApproachOneSpaceLowPincer\n\nPush and Cut]\nPL[W]\n\nAB[gc][cd]\nAW[ec]\nCR[gc]\nLB[hc:b][df:a]\n\n;W[de]C[W1]MN[1]\n;B[dd]C[B2]MN[2]\n;W[ed]C[W3]MN[3]\n;B[ee]C[B4]MN[4]\n;W[fe]C[W5]MN[5]\n;B[ef]C[B6]MN[6]\n;W[gd]C[W7]MN[7]\n;B[dg]C[B8]MN[8]\n;W[id]C[W9]MN[9]\n\n;CR[gc]\nLB[hc:b][df:a]\n)\n",
+          "branchPath": "main",
+          "moveStart": 0,
+          "moveEnd": 9,
+          "diagramIndex": 2
+        }
+      ],
+      "scope": "Exact downloaded diagram sequences; comments are newly authored teaching interpretation, not engine-verified evaluation."
+    },
+    {
+      "id": "joseki-komoku-upper-attach-connect",
+      "url": "https://senseis.xmp.net/?34PointLowApproachUpperAttachment",
+      "family": "3-4",
+      "status": "传统变化片段",
+      "fragments": [
+        {
+          "diagramSGFurl": "https://senseis.xmp.net/diagrams/7/4997847118c8665ccd77ab6bd8603c07.sgf",
+          "downloadedSGF": "(;GM[1]FF[4]SZ[19]\nGN[3-4 point low approach upper attachment]\nPC[http://senseis.xmp.net/?34PointLowApproachUpperAttachment]AP[GoWiki:2009]\nDT[2010-03-20]\nC[Diagram from http://senseis.xmp.net/?34PointLowApproachUpperAttachment\n\n3-4 point low approach upper attachment]\nPL[B]\n\nAB[cd][ed]\nAW[ec][fd]\n\n;B[ee]C[B1]MN[1]\n;W[dc]C[W2]MN[2]\n;B[cc]C[B3]MN[3]\n;W[ic]C[W4]MN[4]\n\n;\n)\n",
+          "branchPath": "main",
+          "moveStart": 0,
+          "moveEnd": 4,
+          "diagramIndex": 2
+        }
+      ],
+      "scope": "Exact downloaded diagram sequences; comments are newly authored teaching interpretation, not engine-verified evaluation."
+    },
+    {
+      "id": "joseki-komoku-upper-attach-cut",
+      "url": "https://senseis.xmp.net/?34PointLowApproachUpperAttachment",
+      "family": "3-4",
+      "status": "传统变化片段",
+      "fragments": [
+        {
+          "diagramSGFurl": "https://senseis.xmp.net/diagrams/13/f375ad8e42b1f5c28827ef5389abb63b.sgf",
+          "downloadedSGF": "(;GM[1]FF[4]SZ[19]\nGN[3-4 point low approach upper attachment]\nPC[http://senseis.xmp.net/?34PointLowApproachUpperAttachment]AP[GoWiki:2009]\nDT[2010-03-20]\nC[Diagram from http://senseis.xmp.net/?34PointLowApproachUpperAttachment\n\n3-4 point low approach upper attachment]\nPL[B]\n\nAB[cd][ed]\nAW[ec][fd]\n\n;B[fc]C[B1]MN[1]\n;W[dd]C[W2]MN[2]\n;B[ee]C[B3]MN[3]\n;W[dc]C[W4]MN[4]\n;B[de]C[B5]MN[5]\n;W[gc]C[W6]MN[6]\n;B[fb]C[B7]MN[7]\n;W[gb]C[W8]MN[8]\n;B[fe]C[B9]MN[9]\n;W[gd]C[W10]MN[10]\n\n;\n)\n",
+          "branchPath": "main",
+          "moveStart": 0,
+          "moveEnd": 10,
+          "diagramIndex": 3
+        }
+      ],
+      "scope": "Exact downloaded diagram sequences; comments are newly authored teaching interpretation, not engine-verified evaluation."
+    },
+    {
+      "id": "joseki-komoku-high-attach-corner",
+      "url": "https://senseis.xmp.net/?34PointHighApproachOutsideContact",
+      "family": "3-4",
+      "status": "传统变化片段",
+      "fragments": [
+        {
+          "diagramSGFurl": "https://senseis.xmp.net/diagrams/47/601969f85a0f67cd39d0f4641665b377.sgf",
+          "downloadedSGF": "(;GM[1]FF[4]SZ[19]\nGN[Outside contact play (2)]\nPC[http://senseis.xmp.net/?34PointHighApproach]AP[GoWiki:2009]\nDT[2009-04-22]\nC[Diagram from http://senseis.xmp.net/?34PointHighApproach\n\nOutside contact play (2)]\nPL[W]\n\nAB[cd]\nLB[ec:b][de:a]\n\n;W[ed]C[W1]MN[1]\n;B[ee]C[B2]MN[2]\n;W[cc]C[W3]MN[3]\n;B[dd]C[B4]MN[4]\n;W[dc]C[W5]MN[5]\n;B[fe]C[B6]MN[6]\n;W[fc]C[W7]MN[7]\n;B[gc]C[B8]MN[8]\n;W[gb]C[W9]MN[9]\n;B[fd]C[B10]MN[10]\n\n;LB[ec:b][de:a]\n)\n",
+          "branchPath": "main",
+          "moveStart": 0,
+          "moveEnd": 10,
+          "diagramIndex": 3
+        }
+      ],
+      "scope": "Exact downloaded diagram sequences; comments are newly authored teaching interpretation, not engine-verified evaluation."
+    },
+    {
+      "id": "joseki-san-san-high-push",
+      "url": "https://senseis.xmp.net/?33PointHighApproach",
+      "family": "3-3",
+      "status": "传统变化片段",
+      "fragments": [
+        {
+          "diagramSGFurl": "https://senseis.xmp.net/diagrams/45/f9847a290ff7e695e3a048eb2e184862.sgf",
+          "downloadedSGF": "(;GM[1]FF[4]SZ[19]\nGN[3-3 point: keima kakari]\nPC[http://senseis.xmp.net/?33PointHighApproach]AP[GoWiki:2009]\nDT[2009-04-22]\nC[Diagram from http://senseis.xmp.net/?33PointHighApproach\n\n3-3 point: keima kakari]\nPL[W]\n\nAB[cc]\nCR[ec][fc][dd][fd]\n\n;W[ed]C[W1]MN[1]\n;B[de]C[B2]MN[2]\n;W[ee]C[W3]MN[3]\n;B[df]C[B4]MN[4]\n;W[ef]C[W5]MN[5]\n;B[dg]C[B6]MN[6]\n\n;CR[ec][fc][dd][fd]\n)\n",
+          "branchPath": "main",
+          "moveStart": 0,
+          "moveEnd": 6,
+          "diagramIndex": 1
+        }
+      ],
+      "scope": "Exact downloaded diagram sequences; comments are newly authored teaching interpretation, not engine-verified evaluation."
+    },
+    {
+      "id": "joseki-san-san-shoulder-base",
+      "url": "https://senseis.xmp.net/?33PointShoulderHit",
+      "family": "3-3",
+      "status": "传统变化片段",
+      "fragments": [
+        {
+          "diagramSGFurl": "https://senseis.xmp.net/diagrams/39/cd857df5966ef1d0119e47d26529dc18.sgf",
+          "downloadedSGF": "(;GM[1]FF[4]SZ[19]\nGN[common pro moves]\nPC[http://senseis.xmp.net/?posting=4241]AP[GoWiki:2009]\nDT[2009-04-22]\nC[Diagram from http://senseis.xmp.net/?posting=4241\n\ncommon pro moves]\nPL[W]\n\nAB[cc]\n\n;W[dd]C[W1]MN[1]\n;B[dc]C[B2]MN[2]\n;W[ed]C[W3]MN[3]\n;B[be]C[B4]MN[4]\n;W[cf]C[W5]MN[5]\n;B[ce]C[B6]MN[6]\n;W[eg]C[W7]MN[7]\n\n;\n)\n",
+          "branchPath": "main",
+          "moveStart": 0,
+          "moveEnd": 7,
+          "diagramIndex": 6
+        }
+      ],
+      "scope": "Exact downloaded diagram sequences; comments are newly authored teaching interpretation, not engine-verified evaluation."
+    },
+    {
+      "id": "joseki-san-san-shoulder-jump-contact",
+      "url": "https://senseis.xmp.net/?33PointShoulderHit",
+      "family": "3-3",
+      "status": "传统变化片段",
+      "fragments": [
+        {
+          "diagramSGFurl": "https://senseis.xmp.net/diagrams/5/f08cdcdfd4de471de774da727947a1c9.sgf",
+          "downloadedSGF": "(;GM[1]FF[4]SZ[19]\nGN[Jump - attach]\nPC[http://senseis.xmp.net/?33PointShoulderHit]AP[GoWiki:2009]\nDT[2009-04-22]\nC[Diagram from http://senseis.xmp.net/?33PointShoulderHit\n\nJump - attach]\nPL[W]\n\nAB[cc][cd]\nAW[dd]\nLB[dg:a]\n\n;W[df]C[W1]MN[1]\n;B[ed]C[B2]MN[2]\n;W[ee]C[W3]MN[3]\n;B[dc]C[B4]MN[4]\n;W[fd]C[W5]MN[5]\n;B[de]C[B6]MN[6]\n;W[ff]C[W7]MN[7]\n;B[fc]C[B8]MN[8]\n;W[gd]C[W9]MN[9]\n;B[cf]C[B10]MN[10]\n\n;LB[dg:a]\n)\n",
+          "branchPath": "main",
+          "moveStart": 0,
+          "moveEnd": 10,
+          "diagramIndex": 14
+        }
+      ],
+      "scope": "Exact downloaded diagram sequences; comments are newly authored teaching interpretation, not engine-verified evaluation."
+    }
+  ]
+}

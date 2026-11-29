@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "name": "Josekle / OGS 定式资料分支快照",
+  "recordCount": 1695,
+  "sourceUrl": "https://raw.githubusercontent.com/okonomichiyaki/josekle/48ed049434b573e05dd0978286982b0c5301285f/sgf/dictionary.sgf",
+  "sourceRepository": "https://github.com/okonomichiyaki/josekle",
+  "sourceCommit": "48ed049434b573e05dd0978286982b0c5301285f",
+  "sourceDate": "2022-02-12T19:40:28Z",
+  "sourceBlob": "4984158f08dcd868d8e9886b2e0bbe621bf7c609",
+  "sha256": "bb21aa0139b45f42732b3a364d0646b494cf82122efef82c19ab4999fa0c3911",
+  "sourceBytes": 173609,
+  "sourceCommitApi": "https://api.github.com/repos/okonomichiyaki/josekle/commits/48ed049434b573e05dd0978286982b0c5301285f",
+  "scraperUrl": "https://raw.githubusercontent.com/okonomichiyaki/josekle/48ed049434b573e05dd0978286982b0c5301285f/sgf/scrape.rb",
+  "license": "MIT",
+  "licenseFile": "references/Josekle-LICENSE.txt",
+  "licenseUrl": "https://raw.githubusercontent.com/okonomichiyaki/josekle/48ed049434b573e05dd0978286982b0c5301285f/LICENSE",
+  "licenseSha256": "bf92c01b73fdfa3d026f9fb0e4cb331554d4d8c154dbbd6f63deaab8be0c0086",
+  "licenseText": "MIT License\n\nCopyright (c) 2022 Michiaki Yamada and contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+  "boardSize": 19,
+  "terminal": "snapshot-leaf",
+  "variationType": "资料分支",
+  "sourceCategories": [
+    "GOOD",
+    "IDEAL"
+  ],
+  "duplicatePolicy": "Chronological colored move sequences modulo the eight 19×19 board symmetries; first original path retained, no transformed records added.",
+  "complexityPolicy": "短变化 ≤10手；中等变化 11–20手；长变化 ≥21手（长度分类，不是难度评级）。",
+  "limitations": [
+    "2022 年 Josekle 批量缓存的 OGS GOOD / IDEAL 分支；源抓取器排除了 variation_label=\"_\"。不是实时 OGS 或现代定式全集。",
+    "每条记录是快照中的一条完整根到叶路径。叶子可能是中间局面或抓取深度截断，不等于 OGS 的 Joseki: Done 标签，不宣称全部为完整定式。",
+    "快照只保留落子和数字 OGS 节点 ID，没有分类标签、完成标签或专业评注；只用源抓取器的筛选规则说明来源，未复制 OGS 评论。",
+    "源文件未声明 SZ，按 SGF 默认 19 路解释。完整原始坐标保留，不裁切或镜像扩充；pass / ot 哨兵 / 越界所在整条路径剔除。",
+    "所有保留路径通过本应用真实棋规（提子、禁自杀、简单劫）校验。此校验保证合法落子，不评价局部双方最优、定式平衡或当前流行程度。",
+    "sourceDate 是 SGF 最后提交时间，不是可证实的 OGS 抓取时间；节点链接按历史 ID 生成，不保证 OGS 页面长期不变。"
+  ],
+  "stats": {
+    "nodeCount": 11765,
+    "candidateLeaves": 2667,
+    "accepted": 1695,
+    "rejected": 972,
+    "deduplicated": 0,
+    "rejectionCounts": {
+      "outOfBoard": 972
+    },
+    "maxDepth": 25
+  },
+  "familyCounts": {
+    "目外": 134,
+    "三三": 41,
+    "高目": 56,
+    "小目": 758,
+    "星位": 706
+  },
+  "complexityCounts": {
+    "中等变化": 864,
+    "短变化": 674,
+    "长变化": 157
+  },
+  "depthCounts": {
+    "3": 11,
+    "4": 46,
+    "5": 53,
+    "6": 81,
+    "7": 101,
+    "8": 124,
+    "9": 109,
+    "10": 149,
+    "11": 143,
+    "12": 114,
+    "13": 114,
+    "14": 104,
+    "15": 83,
+    "16": 78,
+    "17": 66,
+    "18": 61,
+    "19": 56,
+    "20": 45,
+    "21": 29,
+    "22": 23,
+    "23": 16,
+    "24": 16,
+    "25": 73
+  },
+  "captureBranches": 164,
+  "minAcceptedDepth": 3,
+  "maxAcceptedDepth": 25
+}

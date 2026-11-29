@@ -1,0 +1,33 @@
+import {chromium} from 'playwright';
+import {pathToFileURL} from 'node:url';
+import {resolve} from 'node:path';
+import assert from 'node:assert/strict';
+import {archiveRecords} from '../joseki-archive.js';
+const browser=await chromium.launch({channel:'msedge',headless:true});
+try{
+ const page=await browser.newPage({viewport:{width:390,height:844}});
+ const errors=[];page.on('pageerror',e=>errors.push(e.message));
+ await page.goto(pathToFileURL(resolve('一目棋院.html')).href);
+ await page.getByRole('button',{name:'开始学习'}).click();
+ await page.locator('#board [data-x="4"][data-y="4"]').click();
+ assert.equal(await page.locator('[data-action="complete"]').isEnabled(),true);
+ await page.locator('[data-action="complete"]').click();
+ await page.reload();
+ assert.ok(await page.evaluate(()=>JSON.parse(localStorage.getItem('yimu-progress-v1')).completed.includes('intersection')));
+ await page.locator('nav [data-action="nav:joseki"]').click();
+ await page.locator('[data-action="open:invasion-wall"]').click();
+ await page.locator('[data-action="next"]').click();
+ assert.equal(await page.locator('#board [data-x="2"][data-y="2"]').getAttribute('aria-label'),'C17，白子');
+ await page.locator('nav [data-action="nav:joseki"]').click();
+ await page.locator('[data-action="collection:archive"]').click();
+ assert.match(await page.locator('.archive-meta').textContent(),new RegExp(String(archiveRecords.length)));
+ const last=archiveRecords.at(-1);
+ await page.locator('#archive-search').fill(last.id);await page.locator(`[data-action="open:${last.id}"]`).click();
+ await page.locator('[data-action="mode"]').click();
+ for(const [x,y] of last.sequence.slice(1))await page.locator(`#board [data-x="${x}"][data-y="${y}"]`).click();
+ assert.equal(await page.locator('[data-action="complete"]').isEnabled(),true);
+ await page.locator('[data-action="complete"]').click();
+ assert.ok(await page.evaluate(id=>JSON.parse(localStorage.getItem('yimu-progress-v1')).completed.includes(id),last.id));
+ assert.deepEqual(errors,[]);
+ console.log(`PASS self-contained file: lessons, saved progress, joseki replay and ${archiveRecords.length}-branch archive including last-branch recall`);
+}finally{await browser.close()}
